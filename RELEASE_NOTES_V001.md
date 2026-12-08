@@ -12,7 +12,7 @@ MuWD V001 brings multiple WhatsApp profiles into one desktop workspace for peopl
 
 ## Installer
 
-The release asset **`MuWD Installer.zip`** is a password-protected archive containing:
+The release asset **`MuWD.Installer.zip`** is a password-protected archive containing:
 
 - Windows x64: `MuWD-V001-x64-setup.exe`
 - Linux: `MuWD-V001-linux-setup.run`

@@ -18,7 +18,7 @@ MuWD is a **multi-WhatsApp profile manager** for people handling business messag
 
 ## Download MuWD V001
 
-Download **[`MuWD Installer.zip`](../../releases/latest)** from the latest GitHub release. The password-protected archive includes:
+Download **[`MuWD.Installer.zip`](../../releases/latest)** from the latest GitHub release. The password-protected archive includes:
 
 | Platform | Installer |
 |---|---|
