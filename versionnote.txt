@@ -1,0 +1,4 @@
+Version: V001
+Push date/time: 2026-12-08 05:16 PM (Asia/Dhaka)
+Summary: Initial public release of MuWD Multi-WhatsApp Profiles Dock; adds the professional README and V001 release notes, includes the password-protected Windows/Linux installer archive, and publishes product metadata/topics.
+

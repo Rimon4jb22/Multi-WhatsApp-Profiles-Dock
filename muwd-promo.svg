@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">MuWD — Multi-WhatsApp Profiles Dock</title>
+  <desc id="desc">A desktop workspace that brings multiple messaging profiles and conversations together.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1728"/>
+      <stop offset="1" stop-color="#102b37"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#71e3c2"/>
+      <stop offset="1" stop-color="#36b99d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="28" fill="url(#background)"/>
+  <circle cx="1030" cy="72" r="190" fill="#45c7a5" opacity=".08"/>
+  <circle cx="1110" cy="315" r="125" fill="#71e3c2" opacity=".07"/>
+  <rect x="64" y="62" width="58" height="58" rx="18" fill="url(#accent)"/>
+  <path d="M78 101V80h8l7 11 7-11h8v21h-7V91l-8 11-8-11v10z" fill="#08211e"/>
+  <text x="64" y="190" fill="#f4fbfa" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">MuWD</text>
+  <text x="64" y="236" fill="#c2d8d9" font-family="Segoe UI, Arial, sans-serif" font-size="25">Multi-WhatsApp Profiles Dock</text>
+  <text x="64" y="292" fill="#78e0c2" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">One workspace for every conversation.</text>
+  <g transform="translate(755 65)">
+    <rect x="0" y="0" width="360" height="250" rx="20" fill="#f5fbfa" opacity=".97"/>
+    <rect x="0" y="0" width="360" height="44" rx="20" fill="#e5f1ef"/>
+    <path d="M0 24h360v20H0z" fill="#e5f1ef"/>
+    <circle cx="25" cy="22" r="5" fill="#36b99d"/>
+    <circle cx="43" cy="22" r="5" fill="#b7ceca"/>
+    <circle cx="61" cy="22" r="5" fill="#b7ceca"/>
+    <rect x="22" y="66" width="92" height="160" rx="12" fill="#edf5f3"/>
+    <circle cx="51" cy="94" r="12" fill="#36b99d"/>
+    <circle cx="84" cy="94" r="12" fill="#8a9df0"/>
+    <circle cx="51" cy="132" r="12" fill="#f1b15f"/>
+    <rect x="40" y="164" width="46" height="8" rx="4" fill="#c8d9d6"/>
+    <rect x="40" y="181" width="35" height="8" rx="4" fill="#d7e4e1"/>
+    <rect x="137" y="68" width="197" height="20" rx="10" fill="#e7f0ee"/>
+    <rect x="137" y="103" width="150" height="35" rx="12" fill="#e7f0ee"/>
+    <rect x="184" y="151" width="150" height="35" rx="12" fill="#d1f2e8"/>
+    <rect x="137" y="199" width="120" height="10" rx="5" fill="#d6e3e0"/>
+  </g>
+</svg>
